@@ -1,0 +1,26 @@
+# Build and temporary output
+artifacts/
+dist/
+build/
+*.log
+
+# Local environments and dependencies
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+
+# Editor and operating-system files
+.idea/
+.vscode/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local AI-agent configuration
+.claude/
+.codex/
+.agents/
